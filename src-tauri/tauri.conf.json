@@ -1,0 +1,23 @@
+
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "passy-gui",
+  "version": "0.1.0",
+  "identifier": "com.oche.passy",
+  "build": {
+    "beforeDevCommand": "yarn dev",
+    "beforeBuildCommand": "yarn build",
+    "devUrl": "http://localhost:3000",
+    "frontendDist": "dist"
+  },
+  "app": {
+    "windows": [
+      { "title": "Passy GUI", "width": 600, "height": 800 }
+    ],
+    "security": { "csp": null }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all"
+  }
+}
